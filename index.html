@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>German Forest Observation | GFO</title>
+    <link rel="stylesheet" href="leaflet/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="brand">
+        <div class="brand-icon">🌲</div>
+        <div>
+            <h1>GERMAN FOREST OBSERVATION</h1>
+            <p>FOREST MAPPING &amp; VALIDATION PORTAL</p>
+        </div>
+    </div>
+    <div class="header-label">RESEARCH PLATFORM</div>
+</header>
+
+<main class="workspace">
+
+    <aside class="sidebar">
+        <div class="sidebar-heading">
+            <h2>Map Explorer</h2>
+            <p>Explore available forest maps</p>
+        </div>
+
+        <div class="sidebar-section">
+            <h3>AVAILABLE MAPS</h3>
+            <div id="layerList"></div>
+        </div>
+
+        <div class="sidebar-section">
+            <h3>VALIDATION</h3>
+            <p class="sidebar-description">
+                Click on a location in the map to submit your tree species observation.
+                Your answers are put into an e-mail
+                that you send yourself to the project owner.
+            </p>
+        </div>
+
+        <div class="sidebar-bottom">
+            <span>GFO</span>
+            <small>German Forest Observation</small>
+            <nav><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></nav>
+        </div>
+    </aside>
+
+    <section class="map-section">
+        <div class="map-toolbar">
+            <div>
+                <h2>Forest maps of Germany</h2>
+                <span>Click on the map to validate a location</span>
+            </div>
+            <span id="status" class="status">● LOADING MAP</span>
+        </div>
+
+        <div id="map"></div>
+
+        <div class="map-footer">
+            <span id="message">Zoom in for a precise location.</span>
+            <button id="exportBtn" class="export-btn" type="button">↓ Export CSV</button>
+        </div>
+    </section>
+
+</main>
+
+<script src="leaflet/leaflet.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
